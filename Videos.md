@@ -12,6 +12,19 @@ This video shows how EcoKnitware guarantees a successful bind-on for every knit.
 
 "Kniterate 10x10 Swatch with Bind-On and Bind-Off" is a demonstation of using the design app.
 
+### Trouble Videos
+
+#### Documenting trouble with bind-on and bind-off
+
+_playback includes dubious advertising_
+
+https://sendvid.com/49zkqxb3 <br>
+https://sendvid.com/ccvpp5sv <br>
+https://sendvid.com/fm2sdskn <br>
+https://sendvid.com/qytz2uv7 <br>
+https://sendvid.com/34wk3gr2 <br>
+https://sendvid.com/q5vf8y2x <br>
+
 ## General Design
 
 Pitti Immagine Filati presents

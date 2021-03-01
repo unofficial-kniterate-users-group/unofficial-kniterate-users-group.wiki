@@ -19,3 +19,10 @@ Pitti Immagine Filati presents
 
 
 "Exclusively on Pitti Connect, the Accademia Costume & Moda and Modateca Deanna Master's course in Creative Knitwear Design presents the fashion movie featuring the final collections of its students and the winners of the Industry Projects. Thirteen emerging designers have channeled their creativity into capsule collections worn by the inhabitants of CKD CUBE's imaginary city, in a film inspired by Lars Von Trier and David Lynch's atmospheres."
+
+## Academic Research
+
+### RI Seminar: James McCann : On-Demand Machine Knitting for Everyone
+[youtube video](https://youtu.be/iEaK68VRAng?t=1527) _2017_10Oct_06_
+
+James McCann talk at CMU Robotics Institute, widely covering his research interest, and the knitout form, in particular.

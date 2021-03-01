@@ -2,6 +2,8 @@
 
 [Kniterate Machine Files](https://drive.google.com/drive/folders/1ZGSRAW8Xpsljgwf6921empnEAYHdX5yr)
 
+Note: if you are not logged in to a google account, navigation to enclosing folders, folders above in the directory tree, are not shown.
+
 ### Kniterate Files
 
 Kniterate Machine Files/[Kniterate Files](https://drive.google.com/drive/folders/12daBLZrOnNMi8K_j81MruQvtYjWtkJxU)

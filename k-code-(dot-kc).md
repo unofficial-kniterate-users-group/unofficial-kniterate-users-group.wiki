@@ -1,4 +1,25 @@
 ## shared on Google Drive
+
+[Kniterate Machine Files](https://drive.google.com/drive/folders/1ZGSRAW8Xpsljgwf6921empnEAYHdX5yr)
+
+Note: if you are not logged in to a google account, navigation to enclosing folders, folders above in the directory tree, are not shown. 
+
+
+### Kniterate
+
+**Kcode_specs.txt** [containing folder](https://drive.google.com/drive/folders/12daBLZrOnNMi8K_j81MruQvtYjWtkJxU) *Last modified: 2020_10Oct_23*
+
+
+**KS_scarf_Dec19.kcode** [containing folder](https://drive.google.com/drive/folders/1Io31eFd_HMBTm_GDtTRp7-gtXoyJRnUr) *Last modified: 2020_10Oct_25*
+
+**Machine_Sample_25oct20.kc** [containing folder](https://drive.google.com/drive/folders/1gqnkz36SwbHbANLfqSEJC7OzMTjL6fZr) *Last modified: 2020_10Oct_25*
+
+**mask_6.0_WIP_jul20.kcode** [containing folder](https://drive.google.com/drive/folders/1_kB4AsTT96WdZX4csDLTzFbhujP98jUL) *Last modified: 2020_10Oct_25*
+
+**Kniterate_sample_23may20-3.kc** [containing folder](https://drive.google.com/drive/folders/1qW3JIGATsqO6VoY-bcEpnR1JYHU3ALFb) *Last modified: 2020_10Oct_25*
+
+**warmUp_v1.0.kc** [containing folder](https://drive.google.com/drive/folders/1l1bvNgv9HUuK4KeieSit3hiP-8GibQut) *Last modified: 2020_10Oct_25*
+
 ### Bryant
 **TEST 10--G--.kc** [containing folder](https://drive.google.com/drive/folders/1-6khNI2IzkQf9X3y14F5b8EnnrDgq3CM)
 

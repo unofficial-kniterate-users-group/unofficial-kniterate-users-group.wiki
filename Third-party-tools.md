@@ -3,6 +3,16 @@
 
 [knitout-to-Kcode backend](https://github.com/textiles-lab/knitout-backend-kniterate/)
 
+other useful related links:
+
+[in-browser version](https://textiles-lab.github.io/knitout-backend-kniterate/)
+
+[report bugs / discuss features](https://github.com/textiles-lab/knitout-backend-kniterate/issues)
+
+[example knitout that works on kniterate](https://github.com/textiles-lab/knitout-backend-kniterate/tree/master/test-files)
+
+[visualizer for knitout files](https://textiles-lab.github.io/knitout-live-visualizer/)
+
 # EcoKnitWare
 
 ## Original Kniterate kCode Converter

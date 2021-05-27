@@ -14,3 +14,5 @@ and posting email address is not allowed.
 ### Facebook
 
 [Facebook](https://www.facebook.com/groups/kniterate)
+
+> This group is opt-in only for Kniterate current owners or those who have ordered Kniterate machines. It is a simple way to share information, education, contact information, Q&A, etc. for our machines. It is not endorsed by Kniterate.

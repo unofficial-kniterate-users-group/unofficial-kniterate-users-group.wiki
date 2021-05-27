@@ -1,6 +1,6 @@
 ## Official Group
 
-[Official Kniterate Community](https://support.kniterate.com/hc/en-us/community/)
+[Official Kniterate Community](https://support.kniterate.com/hc/en-us/community/topics)
 
 [Previous Kniterate Forum](https://www.kniterate.com/community/)
 

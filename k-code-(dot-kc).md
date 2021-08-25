@@ -55,5 +55,11 @@ Note: if you are not logged in to a google account, navigation to enclosing fold
   [related post](https://support.kniterate.com/hc/en-us/community/posts/360014520877-Stitch-library)
 
 
- 
+### Robert Ingemarsson 
+**the optimised beanie provided by Kniterate**
+[Google Doc](https://drive.google.com/file/d/1JHOL4Ubl9BC-YMu0dKaZIUXgrdyS1v_4/view?usp=sharing)
+
+  example of working code *Shared: 2021_08Aug_24*
+
+  [related post](https://support.kniterate.com/hc/en-us/community/posts/4405933058321)
 

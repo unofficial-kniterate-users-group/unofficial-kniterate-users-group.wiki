@@ -1,4 +1,4 @@
-This is a compilation of resources list on support.kniterate.com for new to v-bed knitting machine knitters
+#Shared on support.kniterate.com
 
 [https://akaspar.pages.cba.mit.edu/machine-knitting/](https://akaspar.pages.cba.mit.edu/machine-knitting/)
 

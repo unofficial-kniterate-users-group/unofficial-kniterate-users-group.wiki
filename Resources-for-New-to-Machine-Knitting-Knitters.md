@@ -1,4 +1,4 @@
-#Shared on support.kniterate.com
+# Shared on support.kniterate.com
 
 [https://akaspar.pages.cba.mit.edu/machine-knitting/](https://akaspar.pages.cba.mit.edu/machine-knitting/)
 

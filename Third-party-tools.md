@@ -26,3 +26,10 @@ This tool converts from the original version of the kniterate _kcode 1.0_
 ## Kniterate kcode Validator
 
 ecoknitware'a [online tool](https://ecoknitware.com/kniterate/validate)  
+
+# Knit Sketching
+
+## Design Tool with Knitout output option
+
+  * [Project Page](http://knitsketching.csail.mit.edu/)
+  * [Online Demo](http://w-x.ch/knitsketching/?init=click:load_server)

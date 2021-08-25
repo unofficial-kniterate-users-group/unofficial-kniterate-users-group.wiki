@@ -1,4 +1,5 @@
 # Shared on support.kniterate.com
+ * [related post](https://support.kniterate.com/hc/en-us/community/posts/4405587939473-New-to-knitting-)
 
 [https://akaspar.pages.cba.mit.edu/machine-knitting/](https://akaspar.pages.cba.mit.edu/machine-knitting/)
 
